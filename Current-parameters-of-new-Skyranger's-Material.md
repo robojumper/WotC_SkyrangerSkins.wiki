@@ -5,8 +5,8 @@ There are three main parts that can be customized with SkyrangerCustomizable_TC 
 * Decal and it's color
 
 ## Possible params
-**Primary Color** - color of almost entire Skyranger (as well as the pattern)
-**Secondary Color** - color of the accents on the Skyranger (the nose and rest yellow parts)
+**Primary Color** - color of almost entire Skyranger (as well as the pattern)  
+**Secondary Color** - color of the accents on the Skyranger (the nose and rest yellow parts)  
 **Decal Color** - color of the decal
 
 **Decal** - points to the texture of decal  
