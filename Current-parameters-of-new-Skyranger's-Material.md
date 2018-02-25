@@ -10,7 +10,7 @@ There are three main parts that can be customized with SkyrangerCustomizable_TC 
 **Decal Color** - color of the decal
 
 **Decal** - points to the texture of decal  
-**DecalTintable** - Tells material if texture is tintable or not, some might be multicolored and we don't want them to tint (bool)  
+**DecalTintable** - Enables recoloring of decals via Decal Color (bool)  
 **DecalUse** - Enables the entire decal system (bool)  
 **DecalForceAlpha** - if decal has very detailed alpha, it will look bad when put on pattern. This forces alpha recalculated from texture itself, rather than using the channel, it's not ideal, but hey
 
@@ -18,6 +18,6 @@ There are three main parts that can be customized with SkyrangerCustomizable_TC 
 **Pattern_UVScale** - scale of the pattern (default 3.0)  
 **PatternUse** - Enables usage of pattern
 
+**Use Tint** - Enables recoloring the main parts of Skyranger via Primary Color  
 **Use Secondary Tint** - Enables recoloring via Secondary Color  
-**Use Tint** - Enables tinting the Skyranger
 
