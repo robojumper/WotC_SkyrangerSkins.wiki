@@ -5,19 +5,19 @@ There are three main parts that can be customized with SkyrangerCustomizable_TC 
 * Decal and it's color
 
 ## Possible params
-**Primary Color** - color of almost entire Skyranger (as well as the pattern)  
-**Secondary Color** - color of the accents on the Skyranger (the nose and rest yellow parts)  
-**Decal Color** - color of the decal
+**Primary Color** (Vector3) - color of almost entire Skyranger (as well as the pattern)  
+**Secondary Color** (Vector3) - color of the accents on the Skyranger (the nose and rest yellow parts)  
+**Decal Color** (Vector3) - color of the decal
 
-**Decal** - points to the texture of decal  
-**DecalTintable** - Enables recoloring of decals via Decal Color (bool)  
-**DecalUse** - Enables the entire decal system (bool)  
-**DecalForceAlpha** - if decal has very detailed alpha, it will look bad when put on pattern. This forces alpha recalculated from texture itself, rather than using the channel, it's not ideal, but hey
+**Decal** (Texture) - points to the texture of decal  
+**DecalTintable** (Float {0;1}) - Enables recoloring of decals via Decal Color
+**DecalUse** (Float {0;1}) - Enables the entire decal system
+**DecalForceAlpha** (Float {0;1}) - if decal has very detailed alpha, it will look bad when put on pattern. This forces alpha recalculated from texture itself, rather than using the channel, it's not ideal, but hey
 
-**Pattern** - points to pattern texture  
-**Pattern_UVScale** - scale of the pattern (default 3.0)  
-**PatternUse** - Enables usage of pattern
+**Pattern** (Texture) - points to pattern texture  
+**Pattern_UVScale** (Float) - scale of the pattern (default 3.0)  
+**PatternUse** (Float {0;1}) - Enables usage of pattern
 
-**Use Tint** - Enables recoloring the main parts of Skyranger via Primary Color  
-**Use Secondary Tint** - Enables recoloring via Secondary Color  
+**Use Tint** (Float {0;1}) - Enables recoloring the main parts of Skyranger via Primary Color  
+**Use Secondary Tint** (Float {0;1}) - Enables recoloring via Secondary Color  
 
